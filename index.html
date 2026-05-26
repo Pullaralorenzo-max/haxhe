@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haxhe SPRL | Terrassement, Démolition & Citernes à Sprimont</title>
+    <meta name="description" content="Entreprise de terrassement et démolition à Sprimont. Spécialiste en pose de citernes à eau et d'épuration. Demandez votre devis gratuit.">
+    <!-- Intégration de Tailwind CSS pour un design pro et rapide -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        construction: {
+                            slate: '#27272a', /* Ardoise */
+                            orange: '#ea580c', /* Orange chantier */
+                            light: '#f4f4f5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-construction-light text-construction-slate font-sans antialiased">
+
+    <!-- 1. BARRE DE NAVIGATION -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid font-black fa-helmet-safety text-construction-orange text-2xl"></i>
+                <span class="text-xl font-bold tracking-wider text-construction-slate">HAXHE <span class="text-construction-orange">SPRL</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-6 font-semibold">
+                <a href="#services" class="hover:text-construction-orange transition">Nos Services</a>
+                <a href="#engagements" class="hover:text-construction-orange transition">Engagements</a>
+                <a href="#contact" class="hover:text-construction-orange transition">Contact</a>
+            </nav>
+            <a href="tel:+3200000000" class="bg-construction-orange text-white px-5 py-2 rounded-lg font-bold hover:bg-orange-700 transition flex items-center space-x-2">
+                <i class="fa-solid fa-phone"></i>
+                <span>Appeler maintenant</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. SECTION HERO (En-tête d'accueil) -->
+    <section class="relative bg-construction-slate text-white py-24 md:py-32">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070')] bg-cover bg-center"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center max-w-4xl">
+            <span class="bg-construction-orange text-xs uppercase font-bold tracking-widest px-3 py-1 rounded-full text-white">Sprimont & Région</span>
+            <h1 class="text-4xl md:text-6xl font-black mt-4 mb-6 leading-tight">
+                Travaux de Terrassement & Démolition de Confiance
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Haxhe SPRL met son expertise à votre service pour préparer vos terrains, démolir en toute sécurité et installer vos systèmes de gestion des eaux.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#contact" class="bg-construction-orange hover:bg-orange-700 text-white font-bold px-8 py-4 rounded-lg shadow-lg transition text-center">
+                    Demander un devis gratuit
+                </a>
+                <a href="#services" class="bg-transparent border-2 border-white hover:bg-white hover:text-construction-slate font-bold px-8 py-4 rounded-lg transition text-center">
+                    Découvrir nos services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ZONE CHIFFRES CLÉS / RASSURANCE -->
+    <section class="bg-white py-8 shadow-sm">
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+                <p class="text-3xl font-black text-construction-orange">100%</p>
+                <p class="text-sm text-gray-600 font-medium">Local (Sprimont)</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-construction-orange">Garantie</p>
+                <p class="text-sm text-gray-600 font-medium">Décennale sur travaux</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-construction-orange">Sur-mesure</p>
+                <p class="text-sm text-gray-600 font-medium">Particuliers & Pros</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-construction-orange">Devis</p>
+                <p class="text-sm text-gray-600 font-medium">Rapide et gratuit</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECTION SERVICES -->
+    <section id="services" class="py-20 container mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight text-construction-slate">
+                Nos Domaines d'Expertise
+            </h2>
+            <div class="h-1 w-20 bg-construction-orange mx-auto mt-4 mb-4"></div>
+            <p class="text-gray-600">Des fondations solides pour tous vos projets de construction et d'aménagement à Sprimont.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-orange-100 text-construction-orange flex items-center justify-center rounded-lg text-xl font-bold mb-4">
+                        <i class="fa-solid fa-digging"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Terrassements</h3>
+                    <p class="text-sm text-gray-600">Préparation de terrains pour maisons, extensions, piscines ou allées de garage. Précision et respect des niveaux.</p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <span class="text-xs font-bold text-construction-orange uppercase tracking-wider">Équipement pro</span>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-orange-100 text-construction-orange flex items-center justify-center rounded-lg text-xl font-bold mb-4">
+                        <i class="fa-solid fa-burst"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Démolition</h3>
+                    <p class="text-sm text-gray-600">Entrepreneurs en démolition de structures en béton, briques ou bois. Intervention sécurisée et évacuation des gravats.</p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <span class="text-xs font-bold text-construction-orange uppercase tracking-wider">Sécurité garantie</span>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-orange-100 text-construction-orange flex items-center justify-center rounded-lg text-xl font-bold mb-4">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Citernes à Eau</h3>
+                    <p class="text-sm text-gray-600">Pose de citernes de récupération d'eau de pluie. Économisez l'eau potable pour vos sanitaires, arrosages et nettoyages.</p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <span class="text-xs font-bold text-construction-orange uppercase tracking-wider">Éco-responsable</span>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="w-12 h-12 bg-orange-100 text-construction-orange flex items-center justify-center rounded-lg text-xl font-bold mb-4">
+                        <i class="fa-solid fa-filter"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Citernes d'Épuration</h3>
+                    <p class="text-sm text-gray-600">Installation et raccordement de fosses septiques et micro-stations d'épuration aux normes wallonnes en vigueur.</p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <span class="text-xs font-bold text-construction-orange uppercase tracking-wider">Normes Wallonie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECTION ARGUMENTS CLIENTS (POURQUOI NOUS) -->
+    <section id="engagements" class="bg-construction-slate text-white py-20">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-construction-orange font-bold uppercase tracking-widest text-sm">Votre chantier entre de bonnes mains</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 mb-6 uppercase">Pourquoi choisir Haxhe SPRL ?</h2>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1 text-construction-orange text-xl"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h4 class="text-lg font-bold">Ancrage Local à Sprimont</h4>
+                            <p class="text-gray-400 text-sm">Nous connaissons parfaitement la géologie de la région, ce qui garantit des terrassements parfaits.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1 text-construction-orange text-xl"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h4 class="text-lg font-bold">Respect des Délais et Devis</h4>
+                            <p class="text-gray-400 text-sm">Pas de mauvaise surprise. Le prix fixé sur le devis reste le prix final de votre facture.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1 text-construction-orange text-xl"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h4 class="text-lg font-bold">Matériel Moderne</h4>
+                            <p class="text-gray-400 text-sm">Une flotte d'engins adaptée à toutes les configurations de chantiers, des plus étroits aux plus vastes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 text-center">
+                <blockquote class="text-xl italic text-gray-300">
+                    "Un travail soigné pour la démolition de notre ancienne dépendance et la mise à niveau du terrain. Nous recommandons Haxhe SPRL les yeux fermés."
+                </blockquote>
+                <p class="mt-4 font-bold text-construction-orange">- Jean-François M., Client à Sprimont</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECTION CONTACT / FORMULAIRE -->
+    <section id="contact" class="py-20 container mx-auto px-4 max-w-4xl">
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden grid md:grid-cols-5">
+            <!-- Infos directes -->
+            <div class="bg-construction-orange p-10 text-white md:col-span-2 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Contactez-nous</h3>
+                    <p class="text-orange-100 text-sm mb-8">Une question ? Un projet de construction ou de rénovation ? Obtenez votre étude de terrain gratuite.</p>
+                    
+                    <div class="space-y-4 font-semibold text-sm">
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone w-5"></i>
+                            <span>+32 (0)4XX XX XX XX</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope w-5"></i>
+                            <span>info@haxhe-terrassement.be</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-location-dot w-5"></i>
+                            <span>4140 Sprimont, Belgique</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-xs text-orange-200 mt-8">
+                    Disponible du lundi au samedi de 7h à 18h.
+                </div>
+            </div>
+            
+            <!-- Formulaire -->
+            <form class="p-10 md:col-span-3 space-y-4 bg-white" onsubmit="event.preventDefault(); alert('Message simulé avec succès !');">
+                <h4 class="text-xl font-bold text-construction-slate mb-2">Demander une étude gratuite</h4>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-xs font-bold uppercase text-gray-500">Nom</label>
+                        <input type="text" placeholder="Dupont" class="w-full mt-1 p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-construction-orange">
+                    </div>
+                    <div>
+                        <label class="text-xs font-bold uppercase text-gray-500">Téléphone</label>
+                        <input type="tel" placeholder="0495 00 00 00" class="w-full mt-1 p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-construction-orange" required>
+                    </div>
+                </div>
+                <div>
+                    <label class="text-xs font-bold uppercase text-gray-500">Type de projet</label>
+                    <select class="w-full mt-1 p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-construction-orange">
+                        <option>Terrassement complet</option>
+                        <option>Travaux de démolition</option>
+                        <option>Pose de citerne à eau de pluie</option>
+                        <option>Pose de citerne d'épuration / fosse</option>
+                        <option>Autre demande</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="text-xs font-bold uppercase text-gray-500">Message / Détails du projet</label>
+                    <textarea rows="4" placeholder="Décrivez brièvement votre projet à Sprimont..." class="w-full mt-1 p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-construction-orange"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-construction-slate hover:bg-black text-white font-bold py-3 rounded-lg transition tracking-wide uppercase text-sm">
+                    Envoyer ma demande
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-construction-slate text-gray-400 py-8 border-t border-gray-800 text-xs">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <div>
+                <p>&copy; 2026 Haxhe SPRL - Sprimont. Tous droits réservés.</p>
+                <p class="mt-1 text-gray-600">Numéro d'entreprise : BE 0XXX.XXX.XXX</p>
+            </div>
+            <div class="flex space-x-4">
+                <span class="text-gray-500">Maquette créée par <strong class="text-construction-orange">Lorenzo Pullara</strong></span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
